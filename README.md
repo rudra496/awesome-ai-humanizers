@@ -44,6 +44,7 @@ The AI text humanizer ecosystem is growing fast. This list brings together the b
 | [**QuillBot**](https://quillbot.com/) | ✅ Generous | Multi-purpose writing tool with paraphraser, summarizer, and tone changer. |
 | [**Humbot**](https://humbot.ai/) | ✅ Limited | AI humanizer focused on bypassing GPTZero and Turnitin. |
 | [**BypassGPT**](https://bypassgpt.ai/) | ✅ Limited | Claims to humanize AI text while maintaining meaning. |
+| [**EndSchool**](https://endschool.today/) | ✅ Generous | AI humanizer and detector with proof on every result — real detector verdicts, saved screenshots, and meaning-change notes. |
 | [**Phrasly.ai**](https://phrasly.ai/) | ✅ Limited | AI humanizer with academic, professional, and casual modes. |
 | [**WriteHuman**](https://writehuman.ai/) | ✅ Limited | AI humanizer and AI detector in one platform. |
 | [**AISEO**](https://aiseo.ai/) | ✅ Limited | AI writing assistant with humanizer, paraphraser, and SEO tools. |
@@ -57,6 +58,7 @@ The AI text humanizer ecosystem is growing fast. This list brings together the b
 | [**Originality.ai**](https://originality.ai/) | Commercial | AI content detector and plagiarism checker for content teams. |
 | [**Winston AI**](https://gowinston.ai/) | Commercial | AI detection with 99.98% claimed accuracy. |
 | [**Copyleaks**](https://copyleaks.com/) | Commercial | AI content detector for education and enterprise. |
+| [**EndSchool**](https://endschool.today/) | Commercial | AI detector with proof — shows the real verdict, saved screenshots, and meaning-change analysis. Free tier included. |
 | [**OpenAI Classifier**](https://github.com/openai/classifier) | Open Source | OpenAI's original (now deprecated) AI text classifier. |
 | [**GLTR**](https://github.com/HCIILab/GLTR) | Open Source | Statistical detection and visualization of AI-generated text. |
 | [**DetectGPT**](https://github.com/eric-mitchell/detect-gpt) | Open Source | Zero-shot machine-generated text detection method. |
