@@ -32,6 +32,7 @@ The AI text humanizer ecosystem is growing fast. This list brings together the b
 | [**StealthHumanizer**](https://github.com/rudra496/StealthHumanizer) | TypeScript | Free, open-source AI humanizer with 35+ providers, 16+ languages, multi-pass ninja mode. No login required. |
 | [**TextHomer**](https://github.com/Yuyz/TextHomer) | Python | Open-source text rewriting tool with paraphrasing and tone adjustment. |
 | [**humanize-text**](https://github.com/Pruthvi-Switch/humanize-text) | Python | Lightweight CLI tool to humanize AI-generated text using local models. |
+| [**RAIW AI Text Humanizer 12B**](https://github.com/wiltodelta/ai-text-humanizer) | Python / GGUF / MLX | Rewrites factual prose in nine languages with Gemma-4-12B. Runs locally with Ollama, llama.cpp or MLX. |
 
 > 💡 Have an open-source humanizer? [Add it here](https://github.com/rudra496/awesome-ai-humanizers/blob/main/CONTRIBUTING.md)!
 
