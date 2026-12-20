@@ -61,6 +61,7 @@ The AI text humanizer ecosystem is growing fast. This list brings together the b
 | [**GLTR**](https://github.com/HCIILab/GLTR) | Open Source | Statistical detection and visualization of AI-generated text. |
 | [**DetectGPT**](https://github.com/eric-mitchell/detect-gpt) | Open Source | Zero-shot machine-generated text detection method. |
 | [**RoBERTa-Base-OpenAI-Detector**](https://github.com/openai/gpt-2-output-dataset) | Open Source | OpenAI's RoBERTa-based detector model. |
+| [ReMynd](https://remyndai.com) | Productivity | Local photographic memory for your Mac and your AI agents. |
 
 ## 📚 Research Papers
 
