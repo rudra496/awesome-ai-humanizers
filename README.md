@@ -39,6 +39,7 @@ The AI text humanizer ecosystem is growing fast. This list brings together the b
 
 | Tool | Free Tier | Description |
 |------|-----------|-------------|
+| [**TryAIHumanizer**](https://tryaihumanizer.com/) | ✅ Limited | Compare multilingual rewrites with the original in a side-by-side diff; guests can try one rewrite of up to 300 words. |
 | [**Undetectable.ai**](https://undetectable.ai/) | ✅ Limited | Popular AI humanizer with multi-language support and readability modes. |
 | [**StealthWriter**](https://stealthwriter.ai/) | ✅ Limited | AI text humanizer that bypasses major AI detectors with multiple ninja models. |
 | [**QuillBot**](https://quillbot.com/) | ✅ Generous | Multi-purpose writing tool with paraphraser, summarizer, and tone changer. |
